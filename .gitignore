@@ -13,3 +13,10 @@ build/
 out/
 *.log
 .env
+node_modules/
+.next/
+dist/
+build/
+out/
+*.log
+.env
